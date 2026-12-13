@@ -1,0 +1,56 @@
+/* 愛玩動物2級 サポートページ: 生成りの台紙と、マークシートの楕円の帯 */
+:root {
+  --paper: #f7f3ec;
+  --card: #fffdf9;
+  --ink: #2a2622;
+  --soft: #6b635a;
+  --faint: #8f877d;
+  --rule: #e3dacd;
+  --teal: #1e7b70;
+  --apricot: #d9772c;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 16px/1.85 -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
+}
+.wrap { max-width: 760px; margin: 0 auto; padding: 20px 20px 48px; }
+a { color: var(--teal); }
+.top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; }
+.app { display: flex; align-items: center; gap: 12px; color: var(--ink); text-decoration: none; font-weight: 700; font-size: 1.15rem; }
+.app img { border-radius: 11px; box-shadow: 0 1px 4px rgba(42, 38, 34, .18); }
+.tabs { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: .9rem; }
+.tabs a { color: var(--soft); text-decoration: none; padding: 2px 0; border-bottom: 2px solid transparent; }
+.tabs a[aria-current="page"] { color: var(--ink); border-bottom-color: var(--ink); }
+.ovals { display: flex; gap: 10px; margin: 18px 0 6px; }
+.ovals i { width: 18px; height: 26px; border: 2px solid var(--faint); border-radius: 50%; }
+.ovals i.on { background: var(--ink); border-color: var(--ink); }
+h1 { font-size: 1.45rem; line-height: 1.5; margin: 22px 0 10px; }
+h2 { font-size: 1.15rem; margin: 36px 0 10px; padding-left: 10px; border-left: 4px solid var(--apricot); }
+h3 { font-size: 1rem; margin: 20px 0 4px; }
+p { margin: 8px 0; }
+.count { font-weight: 700; }
+.panel { background: var(--card); border: 1px solid var(--rule); border-radius: 14px; padding: 14px 18px; }
+ul.points { list-style: none; padding: 0; margin: 0; }
+ul.points li { padding: 10px 0; border-top: 1px solid var(--rule); }
+ul.points li:first-child { border-top: 0; }
+ul.points strong { display: block; }
+table { width: 100%; border-collapse: collapse; font-size: .92rem; }
+th, td { text-align: left; vertical-align: top; padding: 8px 6px; border-bottom: 1px solid var(--rule); }
+th { color: var(--soft); font-weight: 600; white-space: nowrap; }
+td.after { font-weight: 600; }
+.note { color: var(--faint); font-size: .85rem; }
+.store { display: inline-block; margin-top: 10px; padding: 10px 18px; border-radius: 999px; background: var(--apricot); color: #fff; text-decoration: none; font-weight: 600; }
+.store.soon { background: transparent; color: var(--soft); border: 1px dashed var(--faint); font-weight: 500; }
+dl.qa dt { font-weight: 700; margin-top: 14px; }
+dl.qa dt:first-child { margin-top: 0; }
+dl.qa dd { margin: 4px 0 0; color: var(--soft); }
+main.page ul { padding-left: 1.3em; }
+footer { margin-top: 44px; padding-top: 14px; border-top: 1px solid var(--rule); color: var(--faint); font-size: .82rem; }
+@media (max-width: 520px) {
+  h1 { font-size: 1.25rem; }
+  th, td { padding: 7px 4px; }
+}
